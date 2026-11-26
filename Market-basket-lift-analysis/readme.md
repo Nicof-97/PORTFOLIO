@@ -39,15 +39,6 @@ El análisis sigue un enfoque progresivo en cuatro grandes bloques:
 
 - **SQL** (SQLite) — consultas con `SELECT`, `SUM`, `AVG`, `COUNT`, `GROUP BY`, `ORDER BY`, `LIMIT`, subconsultas y funciones de fecha como `strftime`.
 
-## 📌 Insights clave
-
-*(Completá esta sección con los hallazgos más relevantes que hayas obtenido al ejecutar las consultas, por ejemplo:)*
-
-- El ingreso total del período analizado fue de **$X**.
-- El mes con mayor ingreso fue **YYYY-MM**, con **$X**.
-- El departamento **X** concentra la mayor parte de las ventas.
-- El producto **X** es el más vendido en cantidad, mientras que **Y** genera más ingresos.
-- El valor promedio por pedido es de **$X**, y la compra media por cliente es de **$X**.
 
 ## 📎 Anexo: Chuleta de sintaxis SQL
 
