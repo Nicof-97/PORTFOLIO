@@ -1,45 +1,68 @@
+# 📊 Análisis de Insights de Ventas con SQL
 
-📊 Análisis de Insights de Ventas con SQL
-Este proyecto consiste en un análisis exploratorio de datos (EDA) sobre un dataset de tickets de ventas, utilizando SQL como herramienta principal. El objetivo es extraer insights accionables del negocio siguiendo un enfoque estructurado: de lo general a lo específico.
+Este proyecto consiste en un análisis exploratorio de datos (EDA) sobre un dataset de tickets de ventas, utilizando **SQL** como herramienta principal. El objetivo es extraer insights accionables del negocio siguiendo un enfoque estructurado: de lo general a lo específico.
 
-🎯 Objetivo
+## 🎯 Objetivo
+
 Realizar un análisis integral del negocio que permita responder preguntas clave sobre ventas, tendencias, productos, clientes y pedidos, facilitando la toma de decisiones basada en datos.
 
-🧭 Metodología
+## 🧭 Metodología
+
 El análisis sigue un enfoque progresivo en cuatro grandes bloques:
 
-Entendimiento de los datos
+1. **Entendimiento de los datos**
+2. **Ventas y tendencia**
+3. **Productos y secciones**
+4. **Clientes y pedidos**
 
-Ventas y tendencia
+## 📁 Contenido del análisis
 
-Productos y secciones
+### 0. Entendiendo los datos
+- Exploración inicial de la tabla `tickets` para comprender su estructura y contenido.
 
-Clientes y pedidos
+### 1. Ventas y tendencia
+- **Ingreso total** generado por el negocio.
+- **Tendencia mensual de ingresos** para identificar estacionalidad y crecimiento.
 
-📁 Contenido del análisis
-0. Entendiendo los datos
-Exploración inicial de la tabla tickets para comprender su estructura y contenido.
+### 2. Productos y secciones
+- **Rendimiento por departamento** y **por sección**.
+- **Top 10 productos más vendidos** (por cantidad).
+- **Top 10 productos con mayor ingreso** generado.
 
-1. Ventas y tendencia
-Ingreso total generado por el negocio.
+### 3. Clientes y pedidos
+- **Top 20 clientes** por ingresos.
+- **Compra media por cliente**.
+- **Total de pedidos** realizados.
+- **Valor promedio por pedido**.
 
-Tendencia mensual de ingresos para identificar estacionalidad y crecimiento.
+## 🛠️ Herramientas utilizadas
 
-2. Productos y secciones
-Rendimiento por departamento y por sección.
+- **SQL** (SQLite) — consultas con `SELECT`, `SUM`, `AVG`, `COUNT`, `GROUP BY`, `ORDER BY`, `LIMIT`, subconsultas y funciones de fecha como `strftime`.
 
-Top 10 productos más vendidos (por cantidad).
+## 📌 Insights clave
 
-Top 10 productos con mayor ingreso generado.
+*(Completá esta sección con los hallazgos más relevantes que hayas obtenido al ejecutar las consultas, por ejemplo:)*
 
-3. Clientes y pedidos
-Top 20 clientes por ingresos.
+- El ingreso total del período analizado fue de **$X**.
+- El mes con mayor ingreso fue **YYYY-MM**, con **$X**.
+- El departamento **X** concentra la mayor parte de las ventas.
+- El producto **X** es el más vendido en cantidad, mientras que **Y** genera más ingresos.
+- El valor promedio por pedido es de **$X**, y la compra media por cliente es de **$X**.
 
-Compra media por cliente.
+## 📎 Anexo: Chuleta de sintaxis SQL
 
-Total de pedidos realizados.
+El repositorio incluye una guía rápida con la sintaxis básica de una consulta SQL:
 
-Valor promedio por pedido.
-
-🛠️ Herramientas utilizadas
-SQL (SQLite) — consultas con SELECT, SUM, AVG, COUNT, GROUP BY, ORDER BY, LIMIT, subconsultas y funciones de fecha como strftime.
+```sql
+SELECT          -- Campos a extraer
+    id_cliente, SUM(ventas) AS ventas_cliente
+FROM            -- Tabla de origen
+    ventas
+WHERE           -- Filtros (opcional)
+    pais = 'ESPAÑA'
+GROUP BY        -- Agrupación (opcional)
+    id_cliente
+ORDER BY        -- Orden de salida
+    ventas_cliente DESC
+LIMIT           -- Cantidad máxima de filas
+    10;
