@@ -2,8 +2,6 @@
 
 Soy analista de datos y licenciado en Ciencia Política en la UNLaM. Mi experiencia como asesor parlamentario me enseñó a formular preguntas, contrastar fuentes y explicar qué decisión se puede tomar con la información disponible. Hoy aplico ese criterio al análisis de clientes, ventas y gestión pública. Me interesa probar herramientas de inteligencia artificial para automatizar tareas repetitivas, desde la limpieza de datos hasta la preparación de reportes.
 
-**[Abrir el tablero interactivo de la Defensoría](https://nicof-97.github.io/PORTFOLIO/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)** · [Archivo HTML](https://github.com/Nicof-97/PORTFOLIO/blob/8c2b8dfd71301d7b4118cc3ca27c5fc097b6d4e1/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)
-
 ## Proyectos destacados
 
 [Ver índice de proyectos terminados](PROYECTOS%20DESTACADOS/)
@@ -17,6 +15,8 @@ En los pedidos con cilantro orgánico, el **25,4 %** también incluyó limones. 
 ### ¿Cómo responde el Gobierno de la Ciudad a los requerimientos de la Defensoría?
 
 Entre 2020 y 2024 se registraron **33.715 requerimientos** y el **85,11 %** obtuvo respuesta. El tablero permite comparar el volumen por organismo y seguir cómo cambió el tiempo promedio de respuesta. Son dos preguntas distintas para evaluar la gestión: cuánto se responde y cuánto tarda una respuesta.
+
+**[Abrir el tablero interactivo de la Defensoría](https://nicof-97.github.io/PORTFOLIO/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)** · [Archivo HTML](https://github.com/Nicof-97/PORTFOLIO/blob/8c2b8dfd71301d7b4118cc3ca27c5fc097b6d4e1/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)
 
 ## Proyectos en curso
 
