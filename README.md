@@ -1,6 +1,6 @@
 # Nicolás Fernández | Analista de datos
 
-Soy analista de datos y licenciado en Ciencia Política por la UNLaM. Mi experiencia como asesor parlamentario me enseñó a formular preguntas, contrastar fuentes y explicar qué decisión se puede tomar con la información disponible. Hoy aplico ese criterio al análisis de clientes, ventas y gestión pública. Me interesa probar herramientas de inteligencia artificial para automatizar tareas repetitivas, desde la limpieza de datos hasta la preparación de reportes.
+Soy analista de datos y licenciado en Ciencia Política en la UNLaM. Mi experiencia como asesor parlamentario me enseñó a formular preguntas, contrastar fuentes y explicar qué decisión se puede tomar con la información disponible. Hoy aplico ese criterio al análisis de clientes, ventas y gestión pública. Me interesa probar herramientas de inteligencia artificial para automatizar tareas repetitivas, desde la limpieza de datos hasta la preparación de reportes.
 
 ## Proyectos destacados
 
