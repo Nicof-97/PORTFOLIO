@@ -1,59 +1,11 @@
-# 📊 Análisis de Insights de Ventas con SQL
+# Análisis de canasta de compra y venta cruzada
 
-Este proyecto consiste en un análisis exploratorio de datos (EDA) sobre un dataset de tickets de ventas, utilizando **SQL** como herramienta principal. El objetivo es extraer insights accionables del negocio siguiendo un enfoque estructurado: de lo general a lo específico.
+¿Qué producto conviene sugerir cuando un cliente agrega cilantro orgánico a su pedido? En la muestra, el **25,4 % de los pedidos con cilantro orgánico también incluyó limones**. La presencia de limones fue 3,6 veces más frecuente en esos pedidos que en el conjunto de la muestra.
 
-## 🎯 Objetivo
+Una prueba comercial posible sería sugerir limones a una parte de los clientes que agregan cilantro y comparar sus compras con las de un grupo de control. El cilantro aparece en el 3,5 % de los pedidos analizados, un dato importante para estimar el alcance de la prueba.
 
-Realizar un análisis integral del negocio que permita responder preguntas clave sobre ventas, tendencias, productos, clientes y pedidos, facilitando la toma de decisiones basada en datos.
+## Cómo se hizo el análisis
 
-## 🧭 Metodología
+El análisis de ventas en SQL abarca ingresos mensuales, desempeño por departamento y sección, productos más vendidos y valor promedio por pedido. Para estudiar las compras conjuntas, el notebook agrupa los productos por pedido y calcula con Python el soporte, la confianza y el *lift* de las combinaciones. La tabla final vincula las reglas con los identificadores de producto, sección y departamento.
 
-El análisis sigue un enfoque progresivo en cuatro grandes bloques:
-
-1. **Entendimiento de los datos**
-2. **Ventas y tendencia**
-3. **Productos y secciones**
-4. **Clientes y pedidos**
-
-## 📁 Contenido del análisis
-
-### 0. Entendiendo los datos
-- Exploración inicial de la tabla `tickets` para comprender su estructura y contenido.
-
-### 1. Ventas y tendencia
-- **Ingreso total** generado por el negocio.
-- **Tendencia mensual de ingresos** para identificar estacionalidad y crecimiento.
-
-### 2. Productos y secciones
-- **Rendimiento por departamento** y **por sección**.
-- **Top 10 productos más vendidos** (por cantidad).
-- **Top 10 productos con mayor ingreso** generado.
-
-### 3. Clientes y pedidos
-- **Top 20 clientes** por ingresos.
-- **Compra media por cliente**.
-- **Total de pedidos** realizados.
-- **Valor promedio por pedido**.
-
-## 🛠️ Herramientas utilizadas
-
-- **SQL** (SQLite) — consultas con `SELECT`, `SUM`, `AVG`, `COUNT`, `GROUP BY`, `ORDER BY`, `LIMIT`, subconsultas y funciones de fecha como `strftime`.
-
-
-## 📎 Anexo: Chuleta de sintaxis SQL
-
-El repositorio incluye una guía rápida con la sintaxis básica de una consulta SQL:
-
-```sql
-SELECT          -- Campos a extraer
-    id_cliente, SUM(ventas) AS ventas_cliente
-FROM            -- Tabla de origen
-    ventas
-WHERE           -- Filtros (opcional)
-    pais = 'ESPAÑA'
-GROUP BY        -- Agrupación (opcional)
-    id_cliente
-ORDER BY        -- Orden de salida
-    ventas_cliente DESC
-LIMIT           -- Cantidad máxima de filas
-    10;
+[Ver el notebook](notebooks/TPE_MarketBasketAnalysis_colab.ipynb) · [Leer el informe de ventas](Informe%20de%20situacion/An%C3%A1lisis%20de%20Insights.docx) · [Abrir Power BI (puede requerir acceso)](https://app.powerbi.com/groups/me/reports/ec40b2cb-b0d6-4919-902b-10ab9fc0558c?ctid=58a87e73-fe24-4b16-ab92-6a065fa3f682&pbi_source=linkShare)
