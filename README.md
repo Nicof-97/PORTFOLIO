@@ -2,7 +2,7 @@
 
 Soy analista de datos y licenciado en Ciencia Política en la UNLaM. Mi experiencia como asesor parlamentario me enseñó a formular preguntas, contrastar fuentes y explicar qué decisión se puede tomar con la información disponible. Hoy aplico ese criterio al análisis de clientes, ventas y gestión pública. Me interesa probar herramientas de inteligencia artificial para automatizar tareas repetitivas, desde la limpieza de datos hasta la preparación de reportes.
 
-**[Tablero interactivo de la Defensoría (HTML)](https://github.com/Nicof-97/PORTFOLIO/blob/8c2b8dfd71301d7b4118cc3ca27c5fc097b6d4e1/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)** · En GitHub, elegí **Download raw file** y abrilo en el navegador.
+**[Abrir el tablero interactivo de la Defensoría](https://nicof-97.github.io/PORTFOLIO/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)** · [Archivo HTML](https://github.com/Nicof-97/PORTFOLIO/blob/8c2b8dfd71301d7b4118cc3ca27c5fc097b6d4e1/Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)
 
 ## Proyectos destacados
 
