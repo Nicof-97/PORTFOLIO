@@ -1,106 +1,30 @@
-# 📊 Data Analyst Portfolio — Nicolás Fernández
+# Nicolás Fernández | Analista de datos
 
-Licenciado en Ciencia Política orientado a Data Science, con foco en análisis cuantitativo, modelado de datos y generación de insights accionables. Experiencia en análisis exploratorio, preparación de datos, modelado y visualización.
+Soy analista de datos y licenciado en Ciencia Política por la UNLaM. Mi experiencia como asesor parlamentario me enseñó a formular preguntas, contrastar fuentes y explicar qué decisión se puede tomar con la información disponible. Hoy aplico ese criterio al análisis de clientes, ventas y gestión pública. Me interesa probar herramientas de inteligencia artificial para automatizar tareas repetitivas, desde la limpieza de datos hasta la preparación de reportes.
 
-Este repositorio reúne proyectos prácticos de Data Science aplicados a problemas reales de negocio y datos públicos.
+## Proyectos destacados
 
----
+### ¿Qué productos conviene recomendar juntos?
 
-## 🧠 Perfil
+En los pedidos con cilantro orgánico, el **25,4 %** también incluyó limones. Eso equivale a **3,6 veces** la frecuencia habitual de los limones en la muestra. Analicé las compras con Python para identificar combinaciones que valdría la pena probar en una campaña de venta cruzada.
 
-- 🎯 Orientación principal: **Data Science- Data Analyst**
-- 📈 Interés en modelado predictivo y analítica avanzada
-- 🧪 Enfoque en proyectos reproducibles y metodológicos
-- 🗃 Experiencia en análisis de datos, indicadores y métricas
-- 🏛 Background en análisis político y políticas públicas (plus en data aplicada)
+[Ver el análisis de canasta](Market-basket-lift-analysis/) · [Explorar el notebook](Market-basket-lift-analysis/notebooks/TPE_MarketBasketAnalysis_colab.ipynb)
 
----
+### ¿Cómo responde el Gobierno de la Ciudad a los requerimientos de la Defensoría?
 
-## 🛠 Stack Técnico
+Entre 2020 y 2024 se registraron **33.715 requerimientos** y el **85,11 %** obtuvo respuesta. El tablero permite comparar el volumen por organismo y seguir cómo cambió el tiempo promedio de respuesta. Son dos preguntas distintas para evaluar la gestión: cuánto se responde y cuánto tarda una respuesta.
 
-**Lenguajes y librerías**
-- Python
-- pandas
-- numpy
-- matplotlib
-- scikit-learn
+[Ver el tablero en PDF](Proyecto%20Requerimientos%20DATABA/Defensoria%20Requerimientos.pdf)
 
-**Datos y BI**
-- SQL
-- Excel avanzado
-- Power BI
-- Looker Studio
-- IBM Cognos Analytics
+## En desarrollo
 
-**Metodología DS**
-- Data cleaning
-- EDA (Exploratory Data Analysis)
-- Feature engineering
-- Modelado
-- Evaluación de métricas
-- Data storytelling
+**Bank Customer Churn · Retención bancaria.** Analicé 10.000 clientes con Excel y SQL. La tasa de baja fue del **26,87 % entre los clientes inactivos** y del **14,27 % entre los activos**. Estoy terminando el tablero en Power BI para explorar esa brecha por segmento.
 
-**Herramientas**
-- Git / GitHub
-- Jupyter / Colab
-- Kaggle
+**Give Me Some Credit · Riesgo crediticio.** El primer notebook documenta la limpieza de los datos que servirán de base para el análisis de riesgo. [Ver el notebook de limpieza](give-me-some-credit/notebooks/01_Limpieza_datos_.ipynb)
 
----
+## Formación y herramientas
 
-## 📂 Proyectos Destacados
+Licenciado en Ciencia Política (UNLaM) · IBM Data Analyst Professional Certificate  
+SQL · Excel · Python (pandas, NumPy, matplotlib) · Power BI · Looker Studio · IBM Cognos Analytics
 
-### 🛒 Market Basket Analysis — Reglas de Asociación y Lift
-**Objetivo:** detectar relaciones entre productos y oportunidades de venta cruzada.
-
-- Análisis de transacciones
-- Reglas de asociación
-- Métricas: support, confidence, lift
-- Identificación de combinaciones de compra
-- Recomendaciones de cross-sell
-
-📁 `/market-basket-lift-analysis`
-
----
-
-### 💳 Credit Risk Modeling (en progreso)
-Proyecto de Data Science sobre riesgo crediticio usando dataset de Kaggle.
-
-Fases en desarrollo:
-- limpieza de datos
-- tratamiento de outliers
-- análisis exploratorio
-- feature engineering
-- modelado predictivo
-
-📁 `/give-me-some-credit`
-
----
-
-
-## 🔬 Enfoque de Trabajo
-
-Cada proyecto incluye:
-
-- definición del problema
-- exploración de datos
-- decisiones de transformación
-- justificación metodológica
-- métricas de evaluación
-- conclusiones accionables
-
----
-
-## 📬 Contacto
-
-- LinkedIn: https://www.linkedin.com/in/nicolas-fernandez-6332621b3/
-- Email: nicolasignaciofernandez97@gmail.com
-
----
-
-## 🚀 Próximos Proyectos
-
-- Modelos predictivos de riesgo
-- Clasificación supervisada
-- Feature selection
-- Evaluación de modelos
-- Pipelines reproducibles
+[Prácticas de análisis de datos](Practicas%20Coursera/) · [LinkedIn](https://www.linkedin.com/in/nicolas-fernandez-6332621b3/) · [Correo](mailto:nicolasignaciofernandez97@gmail.com)
