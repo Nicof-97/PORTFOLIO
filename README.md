@@ -14,7 +14,9 @@ En los pedidos con cilantro orgánico, el **25,4 %** también incluyó limones. 
 
 Entre 2020 y 2024 se registraron **33.715 requerimientos** y el **85,11 %** obtuvo respuesta. El tablero permite comparar el volumen por organismo y seguir cómo cambió el tiempo promedio de respuesta. Son dos preguntas distintas para evaluar la gestión: cuánto se responde y cuánto tarda una respuesta.
 
-[Ver el tablero en PDF](Proyecto%20Requerimientos%20DATABA/Defensoria%20Requerimientos.pdf)
+[Descargar el tablero interactivo en HTML](Proyecto%20Requerimientos%20DATABA/dashboard-defensoria.html)
+
+En GitHub, seleccioná **Download raw file** y abrí el archivo en tu navegador.
 
 ## En desarrollo
 
